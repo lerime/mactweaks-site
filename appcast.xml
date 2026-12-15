@@ -3,6 +3,39 @@
     <channel>
         <title>MacTweaks</title>
         <item>
+            <title>0.4.2</title>
+            <pubDate>Tue, 15 Dec 2026 20:35:10 +0300</pubDate>
+            <link>https://mactweaks.lerimedt.com</link>
+            <sparkle:version>18</sparkle:version>
+            <sparkle:shortVersionString>0.4.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[# MacTweaks 0.4.2
+
+Middle-click paste is more reliable:
+
+- Selections in Slack, Claude, browsers and other Chromium/Electron apps are remembered in full. Before,
+  a single stray character was sometimes remembered instead.
+- Dragging a window by its title bar, resizing it or dragging a scroll bar no longer replaces the
+  remembered text.
+- Option and Command drag selections are remembered too.
+- A middle click on a field in a window behind others pastes into that field, never into the app that
+  was in front. The paste stops if you click elsewhere or move the pointer away meanwhile.
+- Your clipboard is never touched while it holds a password from a password manager, and it stays on
+  this Mac during a paste.
+- New "Don't remember selections from" list in Settings › Mouse & Trackpad, with password managers
+  listed by default. The remembered text is also forgotten when the screen locks or the Mac sleeps.
+- Terminal is added to "Don't paste in", since it pastes on middle click itself.
+
+Every module's settings page now warns when Accessibility access is missing, with a button that opens
+System Settings.
+]]></description>
+            <enclosure url="https://mactweaks.lerimedt.com/updates/MacTweaks-0.4.2.zip" length="2408055" type="application/octet-stream" sparkle:edSignature="LV9jPJg6f3wJkNH8/29m4VriN99mU15SkhMVLhz0TZcj9yfcW5+3ElA93q+m0svbESn9r4tPMsLeJPw0gHeNAw=="/>
+            <sparkle:deltas>
+                <enclosure url="https://mactweaks.lerimedt.com/updates/MacTweaks18-15.delta" sparkle:deltaFrom="15" length="306974" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="wCUdEDvN/hz6/qfitPEL21lT0FpTh7xo4gbkPrtwQMaRSfdhlFRSbWmW+YRJqC4guM+0NQFpM9mP7fbzaW/IBg=="/>
+                <enclosure url="https://mactweaks.lerimedt.com/updates/MacTweaks18-13.delta" sparkle:deltaFrom="13" length="316254" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="OaeYmSZw91nllwi5elPOj8UGMXV5CoggYhiXXVywVHFqJiXy2tWqey9Z/iRHDHo+brFJQ7CQMiD93rU+gy+vAg=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.4.1</title>
             <pubDate>Wed, 28 Oct 2026 13:22:40 +0300</pubDate>
             <link>https://mactweaks.lerimedt.com</link>
